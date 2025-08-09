@@ -1,0 +1,20 @@
+{
+  "name": "simpleproxypass",
+  "version": "1.0.0",
+  "description": "Simple Reverse Proxy",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "http-proxy": "^1.18.1",
+    "pm2": "^6.0.8"
+  }
+}
